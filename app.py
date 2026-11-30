@@ -26,7 +26,7 @@ def db_time():
     try:
         with pymysql.connect(host=os.getenv("DB_HOST", "db"),
                              user=os.getenv("DB_USER", "flask"),
-                             password=os.environ["DB_PASSWORD"],
+                             password=os.getenv("DB_PASSWORD"),
                              database=os.getenv("DB_NAME", "flask"),
                              connect_timeout=3, read_timeout=3, write_timeout=3) as conn:
             with conn.cursor() as cursor:
