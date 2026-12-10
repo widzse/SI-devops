@@ -12,3 +12,5 @@
 
 
 
+- The user "0" gave root privilege to the container which is bad since any access to that container will automatically get that same level of privilege
+- privilege tru is also bad
