@@ -14,3 +14,10 @@ jobs:
           python3 -m venv .venv
           .venv/bin/pip install -r requirements.txt
           .venv/bin/python -m unittest discover -s test -v
+      - name: Print repository variable and secret
+        env:
+          MY_VAR: ${{ vars.USER_NAME }}
+          MY_SECRET: ${{ secrets.USER_PASSWORD }}
+        run: |
+          echo "Variable value: $MY_VAR"
+          echo "Secret value: $MY_SECRET"
