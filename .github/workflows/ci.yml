@@ -39,6 +39,6 @@ jobs:
           context: .
           push: true
           tags: |
-            widzmarc-jean-nesly-phelle/flask-app:latest
-            widzmarc-jean-nesly-phelle/flask-app:${{ github.sha }}
-            widzmarc-jean-nesly-phelle/flask-app:${{ env.SHORT_SHA }}
+            widzthedvloper/flask-app:latest
+            widzthedvloper/flask-app:${{ github.sha }}
+            widzthedvloper/flask-app:${{ env.SHORT_SHA }}
