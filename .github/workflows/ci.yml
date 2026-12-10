@@ -42,3 +42,11 @@ jobs:
             widzthedvloper/flask-app:latest
             widzthedvloper/flask-app:${{ github.sha }}
             widzthedvloper/flask-app:${{ env.SHORT_SHA }}
+            
+      - name: Print Docker image tags
+        run: |
+          echo "Docker image built and pushed successfully."
+          echo "Image tags:"
+          echo "  widzthedvloper/flask-app:latest"
+          echo "  widzthedvloper/flask-app:${{ github.sha }}"
+          echo "  widzthedvloper/flask-app:${{ env.SHORT_SHA }}"
